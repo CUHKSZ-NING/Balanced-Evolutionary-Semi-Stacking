@@ -11,7 +11,7 @@ from imblearn.ensemble import BalancedBaggingClassifier as BBC
 
 class BalancedEvolutionarySemiStacking(object):
     def __init__(self, clf_1, clf_2=None, n_splits=5, population_size=10, iteration=10, learning_rate='auto',
-                 sampling_ratio=0.1, meta_learner=BBC(base_estimator=SVC(probability=True), replacement=True),
+                 sampling_ratio=0.1, meta_learner=BBC(estimator=SVC(probability=True), replacement=True),
                  evolve=True, verbose=True):
         self.clf_1_ = deepcopy(clf_1)
         if clf_2 is not None:
