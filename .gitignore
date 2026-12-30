@@ -1,0 +1,11 @@
+# Only these source and documentation files belong in the public release.
+# Review new files explicitly before adding them to the list.
+/*
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/BalancedEvolutionarySemiStacking.py
+!/main.py
+!/bess/
+/bess/*
+!/bess/__init__.py
